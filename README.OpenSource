@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "depot_tools",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "2e88a3f08bd8c4a0014eae82729beca935f7f188",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/tools/depot_tools.git@2e88a3f08bd8c4a0014eae82729beca935f7f188",
+        "Description": "Chromium工具包，包含gclient、gn和ninja等构建管理工具"
+    }
+]
